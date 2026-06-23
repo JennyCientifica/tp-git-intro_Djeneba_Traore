@@ -11,8 +11,8 @@ mlflow.set_experiment("TP_MLFlow ")
 X, y = load_breast_cancer(return_X_y=True)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 # Définition des hyperparamètres à tester
-nb_estimateurs = 10
-profondeur_max = 3
+nb_estimateurs = 50
+profondeur_max = 5
 
 mlflow.sklearn.autolog()
 # Entraînement du modèle
